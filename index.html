@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erika Yamada — Wedding and Portrait Photography</title>
+<meta name="description" content="Erika Yamada, freelance wedding and portrait photographer. See her work and get in touch by email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* Change colours and the heading font here */
+:root{--bg:#f3efe9;--ink:#2e2925;--soft:#6d635a;--line:#d9d1c7;--head:"Cormorant Garamond",Georgia,serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2{font-family:var(--head);font-weight:400;line-height:1.1}
+h2{font-size:clamp(2rem,4vw,2.75rem);margin-bottom:1.5rem}
+section,header,footer{padding-left:clamp(1.5rem,6vw,5rem);padding-right:clamp(1.5rem,6vw,5rem)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{min-height:88vh;min-height:88svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:4rem;padding-bottom:4rem}
+.hero h1{font-size:clamp(3.5rem,11vw,7.5rem)}
+.hero p{margin:1.25rem 0 2.75rem;color:var(--soft);font-size:1.2rem;max-width:30ch}
+.button{display:inline-block;padding:.9rem 2.25rem;border:1px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;transition:background .25s,color .25s}
+.button:hover{background:var(--ink);color:var(--bg)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+</style>
+<header class="hero">
+  <h1>Erika Yamada</h1>
+  <p>Unhurried, honest photographs of weddings and the people you love.</p>
+  <a class="button" href="#contact">Get in touch</a>
+</header>
+
+<style>
+.work{max-width:80rem;margin:0 auto;padding-top:3rem;padding-bottom:6rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,4vw,3.5rem)}
+.shot{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;background:var(--c);color:#4a423b;font:italic 1.35rem var(--head);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+<!-- To swap a photo, change its src and alt. 4:5 vertical photos fit without cropping. -->
+<section class="work" aria-label="Selected work">
+  <div class="grid">
+    <div class="shot" style="--c:#ddd3c8"><img src="images/wedding-1.jpg" alt="Bride and groom embracing on a pebble beach, her long veil spread around them" width="1000" height="1250"></div>
+    <div class="shot" style="--c:#d3cbc0"><img src="images/wedding-2.jpg" alt="Couple kissing as wedding guests shower them with petals" width="1000" height="1250"></div>
+    <div class="shot" style="--c:#e2d9cf"><img src="images/wedding-3.jpg" alt="Couple in a green meadow holding balloons, with a corgi in front" width="1000" height="1250"></div>
+    <div class="shot" style="--c:#d8d0c5"><img src="images/wedding-4.jpg" alt="Couple facing each other on a stone terrace in autumn, a castle behind" width="1000" height="1250" loading="lazy"></div>
+    <div class="shot" style="--c:#e0d6ca"><img src="images/wedding-5.jpg" alt="Couple kissing on a curved stone staircase, the ruffled train flowing down the steps" width="1000" height="1250" loading="lazy"></div>
+    <div class="shot" style="--c:#d5cdc3"><img src="images/wedding-6.jpg" alt="Close portrait of bride and groom about to kiss beside a tree" width="1000" height="1250" loading="lazy"></div>
+  </div>
+</section>
+
+<style>
+.about{max-width:44rem;margin:0 auto;text-align:center;padding-top:5rem;padding-bottom:5rem;border-top:1px solid var(--line)}
+.about p+p{margin-top:1.25rem}
+</style>
+<section class="about">
+  <h2>Hello, I’m Erika</h2>
+  <p>I photograph weddings and portraits. I like the in-between moments best: the hand squeeze before the vows, the laugh after you thought I’d stopped shooting.</p>
+  <p>You don’t need to know how to pose. We’ll talk, walk around a little, and I’ll take care of the rest.</p>
+</section>
+
+<style>
+.contact{text-align:center;padding-top:6rem;padding-bottom:7rem;background:#e9e2d9}
+.contact p{color:var(--soft);margin-bottom:2rem}
+.email{font:clamp(1.6rem,6vw,3rem)/1.3 var(--head);color:var(--ink);text-underline-offset:.25em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+</style>
+<section class="contact" id="contact">
+  <h2>Let’s talk</h2>
+  <p>Tell me your date, your place, or just what you have in mind.</p>
+  <a class="email" href="mailto:hello@erikayamada.com">hello@erikayamada.com</a>
+</section>
+
+</body>
+</html>
